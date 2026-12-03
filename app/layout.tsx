@@ -18,11 +18,12 @@ const inter = Inter({
 // fonts
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://nathanparchment.com/"),
   title: "Nathan Parchment | Home",
   description: "My personal website",
   icons: {
-    icon: '/np_logo.png',
-  }
+    icon: "/np_logo.png",
+  },
 };
 
 export default function RootLayout({
@@ -35,7 +36,7 @@ export default function RootLayout({
       <body
         className={`${archivo.variable} ${inter.className} min-h-full flex flex-col`}
       >
-      <Navbar />
+        <Navbar />
         {children}
       </body>
     </html>
