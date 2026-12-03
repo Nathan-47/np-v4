@@ -15,9 +15,24 @@ export async function generateMetadata({
   const { slug } = await params;
   const blog = getBlog(slug);
   if (!blog) return { title: "Blog Not Found" };
+
+  const title = `Nathan Parchment | ${blog.meta.title}`;
+  const image = "/np_logo.png"
+
   return {
-    title: `Nathan Parchment | ${blog.meta.title}`,
+    title,
     description: blog.meta.description,
+    openGraph: {
+      title,
+      description: blog.meta.description,
+      images: [{ url: image, alt: blog.meta.title }],
+    },
+    twitter: {
+      card: "summary",
+      title,
+      description: blog.meta.description,
+      images: [image],
+    },
   };
 }
 
