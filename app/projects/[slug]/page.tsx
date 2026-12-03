@@ -4,7 +4,6 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import { getProject, getProjectSlugs } from "@/app/lib/projects";
 import { PageProps } from "@/app/lib/types";
 
-
 export function generateStaticParams() {
   return getProjectSlugs().map((slug) => ({ slug }));
 }
@@ -17,7 +16,7 @@ export async function generateMetadata({
   if (!project) return { title: "Project Not Found" };
 
   const title = `Nathan Parchment | ${project.meta.title}`;
-  const image = "/np_logo.png"
+  const image = "/np_logo.png";
 
   return {
     title,
@@ -45,7 +44,6 @@ export default async function ProjectPage({
   const project = getProject(slug);
   if (!project) notFound();
 
-  
   return (
     <main className="w-full max-w-3xl mx-auto mb-14 px-6 sm:px-16">
       <article className="prose prose-invert max-w-none">
