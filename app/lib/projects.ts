@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
+import { ProjectMeta } from "./types";
 
 const dir = path.join(process.cwd(), "content/projects");
 
@@ -16,7 +17,7 @@ export function getProject(slug: string) {
   if (!fs.existsSync(file)) return null;
   const { data, content } = matter(fs.readFileSync(file, "utf8"));
   return {
-    meta: data as { title: string; description: string; date: string },
+    meta: data as ProjectMeta,
     content,
   };
 }
