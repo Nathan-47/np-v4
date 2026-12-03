@@ -42,7 +42,7 @@ export default async function BlogDetailPage({ params }: PageProps) {
   if (!blog) notFound();
 
   return (
-    <main className="w-full max-w-3xl mx-auto mb-14 px-6 sm:px-16">
+    <main className="w-full max-w-3xl mx-auto mb-14 mt-10 px-6 sm:px-16">
       <article className="prose prose-invert max-w-none">
         <h1>{blog.meta.title}</h1>
         <p>{blog.meta.description}</p>
