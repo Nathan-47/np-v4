@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import { getProject, getProjectSlugs } from "@/app/lib/projects";
 import { PageProps } from "@/app/lib/types";
+import { LinkButton } from "@/app/components/linkButton";
 
 export function generateStaticParams() {
   return getProjectSlugs().map((slug) => ({ slug }));
@@ -49,7 +50,7 @@ export default async function ProjectPage({
       <article className="prose prose-invert max-w-none">
         <h1>{project.meta.title}</h1>
         <p>{project.meta.description}</p>
-        <MDXRemote source={project.content} />
+        <MDXRemote source={project.content} components={{ LinkButton }}/>
       </article>
     </main>
   );
