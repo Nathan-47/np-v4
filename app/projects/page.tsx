@@ -10,7 +10,7 @@ export default function ProjectPage() {
   return (
     <main className="w-full max-w-5xl mx-auto mb-14 px-6 sm:px-16">
       <h1 className="mb-8">Projects</h1>
-      <p className="-mt-6 mb-20 italic">Logs of my builds and designs</p>
+      <p className="-mt-6 mb-15 italic">Logs of my builds and designs</p>
 
       <div className="group/list grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
         {posts.map((post) => (
@@ -27,6 +27,7 @@ export default function ProjectPage() {
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, 33vw"
                   className="object-cover"
+                  loading="eager"
                 />
               </div>
             )}
@@ -37,7 +38,7 @@ export default function ProjectPage() {
                 {post.tags.map((tag) => (
                   <li
                     key={tag}
-                    className="text-xs px-2 py-0.5 rounded-full border border-white/20"
+                    className="text-xs px-2 mt-4 py-0.5 rounded-full border border-white/90"
                   >
                     {tag}
                   </li>
