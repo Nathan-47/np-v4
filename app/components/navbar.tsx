@@ -12,7 +12,7 @@ export default function Navbar() {
         <div className="flex h-26 items-center justify-between">
           {/* Logo */}
           <Link href="/">
-            <img className="ml-6" src="/np_logo.png" alt="NP logo" width={30} height={30} />
+            <img className="ml-6 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f9c908] focus-visible:ring-offset-2 focus-visible:ring-offset-[#1d1d1d]" src="/np_logo.png" alt="NP logo" width={30} height={30} />
           </Link>
 
           {/* Desktop Menu*/}
@@ -100,7 +100,7 @@ export default function Navbar() {
               after:duration-300
               hover:after:w-full"
             >
-              Blog
+              Writings
             </Link>
 
             <Link
