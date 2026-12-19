@@ -1,0 +1,132 @@
+---
+title: "Eagle and Ball"
+description: "A website redesign with improved performance, accessibility and UI for a student pub located on Birmingham City University campus."
+image: "/images/eagleandball/new_landing_26.PNG"
+tags: ["JQuery", "Wordpress", "Miro", "Figma"]
+---
+
+<LinkButton href="https://www.eagleandball.co.uk/">Visit site</LinkButton>
+
+## What was my role
+<ul>
+    <li>Lead Web Developer</li>
+    <li>Co UX/UI Designer</li>
+</ul>
+
+## Overview of redesign
+The manager of the Eagle & Ball asked for a website refresh with less clunky navigation, imported events that cater to students, a table booking system and more. I also wanted accessibility to be a high priority in both design and testing, so every customer feels welcome when they visit.
+
+### What my team and I aimed to achieve
+<ul>
+    <li>Easier content management</li>
+    <li>Better user clarity</li>
+    <li>Improved accessibility and compliance</li>
+    <li>Future scalability</li>
+    <li>Improved UX flow</li>
+    <li>Modernised design</li>
+    <li>BCUSU events → Eagle & Ball integration</li>
+</ul>
+
+
+## What wasn't working?
+<ul>
+    <li>Content was hard to update. Adding or changing anything on the old site was fiddly for developers and almost impossible for staff.</li>
+    <li>Navigation was cluttered. Many pages were redundant or filled with content that wasn't needed, so users struggled to find what they came for.</li>
+    <li>Food and drink menus were PDFs. PDFs are awkward on mobile (pinching, zooming, sideways scrolling) and often poorly supported by screen readers. They also can't be searched or navigated by category which we found that users wanted.</li>
+    <li>Key information was missing. There was no FAQ, no gallery and no amenities or accessibility list, so first time unique visitors had little reassurance and gives the pub a not so professional look.</li>
+    <li>Booking wasn't prominent, despite being the pub's main priority.</li>
+    <li>Lack of student event displayed on site. Lack of events on website connotes that students may not be the main priority of pub and also decreases pub events footfall with no information given.</li>
+</ul>
+
+<img
+  src="/images/eagleandball/menus.png"
+  alt=""
+  width={1200}
+  height={700}
+  loading="lazy"
+/>
+<i>Old menu page before redesign</i>
+<br /><br />
+
+## Improvements we made
+### Content management
+<ul>
+    <li>My web developer intern was tasked with creating a more usable content management system that other developers, or even staff, could use. We used ACF Pro on WordPress, which has been a great addition and makes adding elements to the site much easier than before.</li>
+</ul>
+
+### Redesigned navigation hierarchy
+<ul>
+    <li>Booking was the pub's main priority, so my designer and I added a booking block at the bottom of every page, letting users book a table or hire the pub if scrolled to the bottom. We also added a booking sidebar on mobile view only so users didn't even need to use the nav menu to book.</li>
+     <li>We reduced the number of pages, as many on the old site were redundant or held unneeded content.</li>
+</ul>
+
+### Improved readability and layout
+<ul>
+    <li>My co-designer and I chose Arial for body text, as it's used on the BCUSU website, and after many sprint sessions chose Merriweather Sans for headings. It suits the pub's Victorian heritage while keeping the site modern but rustic.</li>
+    <li>The old site used PDFs for the food and drinks menus. For the new version we went mobile-first. The menu now lives on the page, with a swiper of food and drink categories at the top. If someone on mobile wants a burger, they can simply scroll the categories, tap one and be smoothly taken to that section of the menu.</li>
+    <li>We added an amenities and accessibility list to the pub website. Other pub websites had one, and its absence can put visitors off, which is a risk we didn't want to take.</li>
+    <li>We also added an FAQ and a gallery, which the old site lacked. Both make the site feel more authentic and trustworthy to first-time visitors.</li>
+</ul>
+
+<img
+  src="/images/eagleandball/events_carousel.PNG"
+  alt=""
+  width={1200}
+  height={700}
+  loading="lazy"
+/>
+<i>RSS feed that displays BCUSU pubs events </i>
+<br /><br />
+
+### Accessibility enhancements
+As an accessibility-focused developer, I reviewed every page against WCAG 2.2 Level AA to the best of my ability. Here are some elements I tackled;
+
+<ul>
+    <li><strong>Colour contrast:</strong> body text meets at least 4.5:1 against its background (3:1 for large text and UI elements like buttons and form borders), so text stays readable for people with low vision or colour blindness, or on a phone in sunlight.</li>
+    <li><strong>Readable type:</strong> Arial for body text and Merriweather Sans for headings are clear, widely supported fonts. The text can be enlarged to 200% without losing content or function.</li>
+    <li><strong>Menus as real page content, not PDFs:</strong> menu content is now real text, so it works with screen readers, browser zoom and translation tools.</li>
+    <li><strong>Keyboard access:</strong> every interactive element, including the menu swiper, booking block and events carousel, can be used without a mouse, in a logical order, with a clearly visible focus.</li>
+    <li><strong>Screen reader support:</strong> a logical heading structure, descriptive link text, labelled form fields on the booking forms, alt text on gallery images, and ARIA labels where needed. [I used the built in narrator voice over to test this]</li>
+    <li><strong>Carousel controls:</strong> the events carousel can be navigated manually, so moving content doesn't cause problems for users with attention. An issue that we are looking to resolve is to add controls that allow users to manually stop the carousel to reduce motion sensitivities.</li>
+    <li><strong>Mobile first, responsive layout:</strong> content reflows at small screen sizes without horizontal scrolling, and touch targets are large enough to tap easily.</li>
+    <li><strong>Clear forms and errors:</strong> booking fields have visible labels, and errors are explained to the user.</li>
+    <li><strong>Testing:</strong> I combined automated tools with manual checks. [Lighthouse was used to help with accessibility and performance, used chrome tool WCAG contrast checker then as said before Microsoft built in voice over as a screen reader.]</li>
+    <li><strong>Amenities and accessibility list:</strong> the list sets out what visitors can expect before they arrive, such as step-free access and accessible toilets.</li>
+</ul>
+
+
+### RSS feed integration
+<ul>
+    <li>When planning the site, we wanted events pulled through from the BCUSU website into the Eagle & Ball site. We currently use an RSS feed that filters the pub's events into the website, displayed on a carousel. We chose RSS over an API for ease of implementation, as the data is already provided by our CMS platform, MSL.</li>
+</ul>
+
+
+## Decision thinking
+<img
+  src="/images/eagleandball/wireframe_draft.png"
+  alt="Whiteboard written wireframe of mobile first designs"
+  width={1200}
+  height={700}
+  loading="lazy"
+/>
+<i>Me and our Graphic designer creating mobile first wireframe drafts</i>
+<br /><br />
+
+<img
+  src="/images/eagleandball/miro_board_plan.png"
+  alt="miro board with pub website redesign planning"
+  width={1200}
+  height={700}
+  loading="lazy"
+/>
+<i>Wireframe planning on our group Miro board</i>
+<br /><br />
+
+<img
+  src="/images/eagleandball/contact_page.jpg"
+  alt="v.01 of contact page designed on Figma"
+  width={1200}
+  height={700}
+  loading="lazy"
+/>
+<i>An old figma design of our version 1 of the contact page</i>
