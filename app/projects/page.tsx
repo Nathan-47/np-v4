@@ -5,7 +5,7 @@ import { getProject, getProjectSlugs } from "@/app/lib/projects";
 export default function ProjectPage() {
   const posts = getProjectSlugs()
     .map((slug) => ({ slug, ...getProject(slug)!.meta }))
-    .sort((a, b) => (a.date < b.date ? 1 : -1));
+    .sort((a, b) => (a.date < b.date ? 1 : 1));
 
   return (
     <main className="w-full max-w-5xl mx-auto mb-14 px-6 sm:px-16">
